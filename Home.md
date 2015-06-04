@@ -6,4 +6,5 @@ log4stash provide few logging filters similar to the filters on [logstash](http:
 
 The origin of log4stash is [@jptoto](https://github.com/jptoto)'s [log4net.ElasticSearch](https://github.com/jptoto/log4net.ElasticSearch) repository.
 
-#### I'm currently working on documenting log4stash and hope it will be ready soon!
+#### Under construction
+I'm currently working on documenting log4stash and hope it will be ready soon!
