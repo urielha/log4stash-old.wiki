@@ -1,5 +1,8 @@
 # Welcome to the log4stash wiki!
 
+### Please move to the [log4stash new repo](https://github.com/urielha/log4stash/wiki)
+
+
 log4stash is a [log4net](http://logging.apache.org/log4net/) appender to log messages to the [ElasticSearch](http://www.elasticsearch.org) document database. ElasticSearch offers robust full-text search engine and analyzation so that errors and messages can be indexed quickly and searched easily.
 
 log4stash provide few logging filters similar to the filters on [logstash](http://logstash.net).
